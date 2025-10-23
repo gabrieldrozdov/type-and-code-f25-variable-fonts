@@ -1,0 +1,15 @@
+/* Import fonts */
+@font-face {
+	font-family: "Paint";
+	src: url("../fonts/TMT-Paint-Regular.otf");
+}
+
+/* Default styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	font-family: "Paint";
+}
